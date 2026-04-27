@@ -1,0 +1,243 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>LBN Production | Films in Motion. Moments That Matter.</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    <link rel="stylesheet" href="index files/index.css">
+</head>
+<body>
+    <!-- ✅ zoe-chat.html -->
+    <div id="aj247-chat-container">
+        <div id="aj247-chat-widget">
+            <div id="chat-header">
+                <span>💬 Zoe – your assistant</span>
+                <button id="chat-close-btn" aria-label="Close Chat">✖</button>
+            </div>
+            
+            <button id="clear-history-btn" style="
+                background: none;
+                color: white;
+                border: none;
+                font-size: 0.8rem;
+                margin-top: 4px;
+                margin-bottom: 4px;
+                cursor: pointer;
+                text-decoration: underline;
+                opacity: 0.8;
+            ">🗑️ Clear Chat</button>
+
+            <div id="chat-log"></div>
+
+            <div class="chat-note">
+            ⚠️ Zoe is still learning and improving. Responses may vary.
+            </div>
+
+            <div id="chat-input-bar">
+                <input type="text" id="chat-input" placeholder="Ask me anything..." />
+                <button id="chat-send-btn" aria-label="Send">
+                    <i class="fas fa-paper-plane"></i>
+                </button>
+            </div>
+        </div>
+    </div>
+
+    <button id="chat-toggle-btn">
+    <span class="emoji">💬</span><span class="chat-label">Chat</span>
+    </button>
+
+
+    <!-- Header/Navigation -->
+    <header>
+        <a href="index.html" class="logo">LBN<span> Production</span></a>
+        <div class="hamburger" id="hamburger">
+            <i class="fas fa-bars"></i>
+        </div>
+        <nav>
+            <ul id="nav-menu">
+                <li><a href="index.html">Home</a></li>
+                <li><a href="josiah.html">Videography</a></li>
+                <li><a href="anthony.html">Photography</a></li>
+                <li><a href="about.html">About Us</a></li>
+                <li><a href="contact.html">Contact</a></li>
+                <li><a href="contact.html#booking" class="nav-btn">Book Now</a></li>
+            </ul>
+        </nav>
+    </header>
+
+    <!-- Hero Section -->
+    <section class="hero">
+        <h1 class="fade-in">LBN<span> Production</span></h1>
+        <p class="fade-in delay-1">Films in Motion. Moments That Matter.</p>
+        <p class="fade-in delay-1">A passionate production team capturing weddings, brands, and businesses with cinematic excellence.</p>
+        <div class="hero-btns fade-in delay-2">
+            <a href="josiah.html" class="btn btn-primary"><i class="fas fa-video"></i>Explore Videography</a>
+            <a href="anthony.html" class="btn btn-secondary"><i class="fas fa-camera"></i>Explore Photography</a>
+        </div>
+    </section>
+
+    <!-- Services Section -->
+    <section class="section">
+        <h2 class="section-title">Our Services</h2>
+        <div class="services-grid">
+            <div class="service-card fade-in">
+                <div class="service-icon"><i class="fas fa-ring"></i></div>
+                <h3>Wedding Shoot</h3>
+                <p>Timeless cinematic storytelling that preserves every precious moment of your special day — from the vows to the celebration.</p>
+            </div>
+            <div class="service-card fade-in delay-1">
+                <div class="service-icon"><i class="fas fa-briefcase"></i></div>
+                <h3>Business Promos &amp; Reels</h3>
+                <p>Elevate your brand with compelling promo videos and short-form reels crafted to captivate your audience and drive results.</p>
+            </div>
+            <div class="service-card fade-in delay-2">
+                <div class="service-icon"><i class="fas fa-camera"></i></div>
+                <h3>Brand Shoot</h3>
+                <p>High-quality visual content that tells your brand story — product shoots, lifestyle photography, and identity-driven imagery.</p>
+            </div>
+            <div class="service-card fade-in delay-2 other">
+                <div class="service-icon"><i class="fas fa-ellipsis-h"></i></div>
+                <h3>Other</h3>
+                <p>Flexible and creative coverage for unique events and special occasions outside our main categories.</p>
+            </div>
+        </div>
+    </section>
+
+    <!-- About Section -->
+    <section class="section about">
+        <div class="about-container">
+            <div class="about-text">
+                <h2>The LBN Team</h2>
+                <p>LBN Production is built on a team of passionate visual storytellers with complementary skills and a shared vision for delivering cinematic excellence across every project.</p>
+                <p class="about-tagline">"One team. One vision. Your story, beautifully told."</p>
+            </div>
+            <div class="team-members">
+                <div class="team-member fade-in delay-1">
+                    <img src="team-members/Mohan.PNG" alt="Mohan Raut - Production Head" class="member-photo">
+                    <h3 class="member-name">Mohan Raut</h3>
+                    <p class="member-role">Production Head</p>
+                    <p>Drives the creative vision and operational excellence behind every LBN project.</p>
+                </div>
+                <div class="team-member fade-in delay-1">
+                    <img src="team-members/lalit.JPG" alt="Lalit Sewa - Cinematographer" class="member-photo">
+                    <h3 class="member-name">Lalit Sewa</h3>
+                    <p class="member-role">Cinematographer</p>
+                    <p>Brings cinematic brilliance to every frame with masterful camera work and lighting.</p>
+                </div>
+                <div class="team-member fade-in delay-1">
+                    <img src="team-members/alok.JPG" alt="Alok - Video Editor" class="member-photo">
+                    <h3 class="member-name">Alok</h3>
+                    <p class="member-role">Video Editor</p>
+                    <p>Weaves footage, music, and color grading into emotionally resonant films.</p>
+                </div>
+                <div class="team-member fade-in delay-1">
+                    <img src="team-members/sanju.JPG" alt="Sanju - Video Editor" class="member-photo">
+                    <h3 class="member-name">Sanju</h3>
+                    <p class="member-role">Video Editor</p>
+                    <p>Precision editing and creative instinct that give LBN videos their signature polished look.</p>
+                </div>
+            </div>
+        </div>
+    </section>
+    
+
+    <!-- Portfolio Section -->
+    <section class="section">
+        <h2 class="section-title">Our Work</h2>
+        <div class="portfolio-grid">
+            <a href="https://www.facebook.com/share/r/1Cg1v6MiJS/?mibextid=wwXIfr" target="_blank" rel="noopener" class="portfolio-item fade-in delay-2">
+                <img src="portfolio thumbnai/IMG_4514.PNG" alt="LBN Production – Video 1" class="portfolio-img">
+                <div class="portfolio-overlay">
+                    <i class="fab fa-facebook portfolio-icon video-icon"></i>
+                </div>
+            </a>
+
+            <a href="https://www.facebook.com/share/r/1AsoamP46W/?mibextid=wwXIfr" target="_blank" rel="noopener" class="portfolio-item fade-in delay-1">
+                <img src="portfolio thumbnai/IMG_4516.PNG" alt="LBN Production – Video 2" class="portfolio-img">
+                <div class="portfolio-overlay">
+                    <i class="fab fa-facebook portfolio-icon video-icon"></i>
+                </div>
+            </a>
+
+            <a href="https://www.facebook.com/share/r/1ESuQ5D9sV/?mibextid=wwXIfr" target="_blank" rel="noopener" class="portfolio-item fade-in">
+                <img src="portfolio thumbnai/IMG_4518.PNG" alt="LBN Production – Video 3" class="portfolio-img">
+                <div class="portfolio-overlay">
+                    <i class="fab fa-facebook portfolio-icon video-icon"></i>
+                </div>
+            </a>
+
+            <a href="https://www.facebook.com/share/r/1RUD6e9Cio/?mibextid=wwXIfr" target="_blank" rel="noopener" class="portfolio-item fade-in delay-1">
+                <img src="portfolio thumbnai/IMG_4520.PNG" alt="LBN Production – Video 4" class="portfolio-img">
+                <div class="portfolio-overlay">
+                    <i class="fab fa-facebook portfolio-icon video-icon"></i>
+                </div>
+            </a>
+
+            <a href="https://www.facebook.com/share/p/1DjGBCfCyJ/?mibextid=wwXIfr" target="_blank" rel="noopener" class="portfolio-item fade-in delay-1">
+                <img src="portfolio thumbnai/IMG_4521.jpg" alt="LBN Production – Video 5" class="portfolio-img">
+                <div class="portfolio-overlay">
+                    <i class="fab fa-facebook portfolio-icon video-icon"></i>
+                </div>
+            </a>
+        </div>
+    </section>
+
+
+
+    <!-- Booking CTA -->
+    <section class="booking-cta">
+        <h2>Ready to Create Something Remarkable?</h2>
+        <p>We offer full production services for weddings, brands, and businesses. Let's bring your vision to life.</p>
+        <div class="booking-btns">
+            <a href="contact.html" class="booking-btn video-btn"><i class="fas fa-ring"></i> Book a Wedding</a>
+            <a href="contact.html" class="booking-btn photo-btn"><i class="fas fa-briefcase"></i> Business Promo</a>
+            <a href="contact.html" class="booking-btn duo-btn"><i class="fas fa-handshake"></i> Book the Full Team</a>
+        </div>
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">LBN<span> Production</span></div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="anthony.html">Photography</a></li>
+                    <li><a href="josiah.html">Videography</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="contact.html">Wedding Shoot</a></li>
+                    <li><a href="contact.html">Business Promos &amp; Reels</a></li>
+                    <li><a href="contact.html">Brand Shoot</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Follow Us</h3>
+                <ul class="social-links">
+                    <li><a href="https://www.instagram.com/thelbnproduction/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a></li>
+                    <li><a href="https://www.facebook.com/share/18ho81QRVx/?mibextid=wwXIfr" target="_blank" rel="noopener"><i class="fab fa-facebook"></i></a></li>
+                    <li><a href="https://www.youtube.com/@lbnproduction" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a></li>
+                    <li><a href="https://www.tiktok.com/@thelbnproduction" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a></li>
+                    <li><a href="https://www.tiktok.com/@lbn_creation" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a></li>
+                    <li><a href="https://www.linkedin.com/company/the-lbn-production/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 LBN Production. All rights reserved.
+        </div>
+    </footer>
+
+    <script src="index files/index.js"></script>
+</body> 
+</html>

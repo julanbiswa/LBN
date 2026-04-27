@@ -1,0 +1,217 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0"/>
+  <title>Contact Us | LBN Production</title>
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Montserrat:wght@300;400;500;600;700&family=Playfair+Display:ital,wght@0,400;0,500;1,400&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+  <link rel="stylesheet" href="contact-files/contact.css">
+</head>
+<body>
+
+  <!-- ✅ Zoe Chat -->
+  <div id="aj247-chat-container">
+    <div id="aj247-chat-widget">
+      <div id="chat-header">
+        <span>💬 Zoe – your assistant</span>
+        <button id="chat-close-btn" aria-label="Close Chat">✖</button>
+      </div>
+      <button id="clear-history-btn" style="
+        background: none;
+        color: white;
+        border: none;
+        font-size: 0.8rem;
+        margin-top: 4px;
+        margin-bottom: 4px;
+        cursor: pointer;
+        text-decoration: underline;
+        opacity: 0.8;
+      ">🗑️ Clear Chat</button>
+      <div id="chat-log"></div>
+      <div class="chat-note">
+        ⚠️ Zoe is still learning and improving. Responses may vary.
+      </div>
+      <div id="chat-input-bar">
+        <input type="text" id="chat-input" placeholder="Ask me anything..." />
+        <button id="chat-send-btn" aria-label="Send">
+          <i class="fas fa-paper-plane"></i>
+        </button>
+      </div>
+    </div>
+  </div>
+
+  <button id="chat-toggle-btn">
+    <span class="emoji">💬</span><span class="chat-label">Chat</span>
+  </button>
+
+  <!-- Header/Navigation -->
+  <header>
+    <a href="index.html" class="logo">LBN<span> Production</span></a>
+    <div class="hamburger" id="hamburger">
+      <i class="fas fa-bars"></i>
+    </div>
+    <nav>
+      <ul id="nav-menu">
+        <li><a href="index.html">Home</a></li>
+        <li><a href="josiah.html">Videography</a></li>
+        <li><a href="anthony.html">Photography</a></li>
+        <li><a href="about.html">About Us</a></li>
+        <li><a href="contact.html">Contact</a></li>
+        <li><a href="contact.html#booking" class="nav-btn">Book Now</a></li>
+      </ul>
+    </nav>
+  </header>
+
+  <!-- Contact + FAQ Side by Side -->
+  <section class="contact-faq-wrapper fade-in">
+
+    <!-- Contact Section (Right) -->
+    <div class="contact-section">
+      <h2>Contact Us</h2>
+      <p>Let’s capture something amazing together.</p>
+      <form action="https://formsubmit.co/lbnproductionofficial@gmail.com" method="POST">
+    <label for="name">Name</label>
+    <input type="text" name="name" id="name" placeholder="John Smith" required>
+
+    <label for="email">Email</label>
+    <input type="email" name="email" id="email" placeholder="johnsmith@email.com" required>
+
+    <label for="message">Message</label>
+    <textarea name="message" id="message" rows="6" placeholder="Tell us about your event, date, and location..." required></textarea>
+
+        <input type="hidden" name="_captcha" value="false">
+        <input type="hidden" name="_next" value="thank-you.html">
+
+        <button type="submit">Send Message</button>
+      </form>
+      <div style="margin-top: 1.5em; text-align: center;">
+        <a href="tel:+9779749230085" class="contact-btn" style="display: inline-block; padding: 0.75em 1.5em; background: #0078d4; color: #fff; border-radius: 5px; text-decoration: none; font-weight: 500;">Call Us: +977 9749230085</a>
+      </div>
+    </div>
+
+    <!-- FAQ Section (Left) -->
+    <div class="faq-section">
+      <h2>Frequently Asked Questions</h2>
+      <div class="faq-list">
+        <div class="faq-item">
+          <button class="faq-question" type="button">What types of events do you cover?</button>
+          <div class="faq-answer">We cover wedding shoots, business promos &amp; reels, and brand shoots.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">How far in advance should I book you?</button>
+          <div class="faq-answer">Up to one year in advance. Minimum booking notice is 3 weeks.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Do you require a deposit to secure a date?</button>
+          <div class="faq-answer">Yes. A 30% non-refundable deposit is required to confirm your booking.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Do you charge travel fees?</button>
+          <div class="faq-answer">We are based in Gaighat, Udayapur, Nepal. Local travel is included. For shoots outside the district, travel costs are discussed during booking.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">How is coverage structured?</button>
+          <div class="faq-answer">We offer coverage by the hour and by location. Packages are flexible and can be customized to fit your needs.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Do you capture both candid moments and posed shots?</button>
+          <div class="faq-answer">Yes. We do both so you get the full story of your event.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Can I customize a package?</button>
+          <div class="faq-answer">Absolutely. Our packages are suggestions — we tailor them to you.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Is editing included in the price?</button>
+          <div class="faq-answer">Yes, editing is included.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">How many people are on your team?</button>
+          <div class="faq-answer">We have 4 team members: a Production Head, a Cinematographer, and 2 Video Editors.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">How long does editing usually take?</button>
+          <div class="faq-answer">3–8 weeks, depending on the size of the project.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">How will I receive my photos/videos?</button>
+          <div class="faq-answer">Currently via USB. In the future, we plan to also offer online galleries.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Can I request revisions on the final photo & video?</button>
+          <div class="faq-answer">Yes. Up to 2 revisions are included.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Do you keep backup copies of my files?</button>
+          <div class="faq-answer">Yes. We keep backups for at least 3 months. If you need files later, ask — we might still have them.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Do you create highlight reels or social media clips?</button>
+          <div class="faq-answer">Yes, highlight reels and short clips are available.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Do you offer drone footage?</button>
+          <div class="faq-answer">Not yet. Drone footage is something we’re planning to add as our studio grows.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Where are you based?</button>
+          <div class="faq-answer">We are based in Gaighat, Udayapur, Nepal and serve clients across Nepal. Contact us for projects outside our region.</div>
+        </div>
+        <div class="faq-item">
+          <button class="faq-question" type="button">Do you provide same-day edits?</button>
+          <div class="faq-answer">Yes, we can provide a short highlight reel the same day for weddings or sports. But it there will be an extra fee (+20%). </div>
+        </div>
+      </div>
+    </div>
+
+    </section>
+
+    <!-- Footer -->
+    <footer>
+        <div class="footer-container">
+            <div class="footer-logo">LBN<span> Production</span></div>
+            <div class="footer-links">
+                <h3>Quick Links</h3>
+                <ul>
+                    <li><a href="index.html">Home</a></li>
+                    <li><a href="anthony.html">Photography</a></li>
+                    <li><a href="josiah.html">Videography</a></li>
+                    <li><a href="about.html">About Us</a></li>
+                    <li><a href="contact.html">Contact</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Services</h3>
+                <ul>
+                    <li><a href="contact.html">Wedding Shoot</a></li>
+                    <li><a href="contact.html">Business Promos &amp; Reels</a></li>
+                    <li><a href="contact.html">Brand Shoot</a></li>
+                </ul>
+            </div>
+            <div class="footer-links">
+                <h3>Follow Us</h3>
+                <ul class="social-links">
+                    <li><a href="https://www.instagram.com/thelbnproduction/" target="_blank" rel="noopener"><i class="fab fa-instagram"></i></a></li>
+                    <li><a href="https://www.facebook.com/share/18ho81QRVx/?mibextid=wwXIfr" target="_blank" rel="noopener"><i class="fab fa-facebook"></i></a></li>
+                    <li><a href="https://www.youtube.com/@lbnproduction" target="_blank" rel="noopener"><i class="fab fa-youtube"></i></a></li>
+                    <li><a href="https://www.tiktok.com/@thelbnproduction" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a></li>
+                    <li><a href="https://www.tiktok.com/@lbn_creation" target="_blank" rel="noopener"><i class="fab fa-tiktok"></i></a></li>
+                    <li><a href="https://www.linkedin.com/company/the-lbn-production/" target="_blank" rel="noopener"><i class="fab fa-linkedin"></i></a></li>
+                </ul>
+            </div>
+        </div>
+        <div class="copyright">
+            &copy; 2026 LBN Production. All rights reserved.
+        </div>
+    </footer>
+
+  <script src="contact-files/contact.js"></script>
+</body>
+</html>
+
+
+
+
